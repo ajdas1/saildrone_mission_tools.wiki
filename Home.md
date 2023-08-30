@@ -8,7 +8,7 @@ Some of the things included in this repository:
 - retrieving latest position of gliders Franklin and 1091. [[Link|Retrieving-glider-positions]]
 - downloading the latest (generic) saildrone data. [[Link|Downloading saildrone data]]
 - predicting JASON-3 satellite overpass times at a location. [[Link|Predicting JASON‐3 overpass times]]
-- comparing saildrone and buoy observations.
+- comparing saildrone and buoy observations. [[Link|Buoy comparison]]
 - plotting aircraft reconnaissance track with dropsondes and saildrone positions.
 - creating PDFs with NHC 7-day outlooks, forecasted tracks, and historical TS-wind radii.
 
