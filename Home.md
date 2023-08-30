@@ -10,7 +10,7 @@ Some of the things included in this repository:
 - predicting JASON-3 satellite overpass times at a location. [[Link|Predicting JASON‐3 overpass times]]
 - comparing saildrone and buoy observations. [[Link|Buoy comparison]]
 - plotting aircraft reconnaissance track with dropsondes and saildrone positions. [[Link|Aircraft reconnaissance]]
-- creating PDFs with NHC 7-day outlooks, forecasted tracks, and historical TS-wind radii.
+- creating PDFs with NHC 7-day outlooks, forecasted tracks, and historical TS-wind radii. [[Link|Tropical system outlooks]]
 
 The data folders are laid out as follows:
 - **bash** contains some `.sh` scripts that automate these workflows (should work in bash)
