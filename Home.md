@@ -1,6 +1,5 @@
 Welcome to the saildrone_mission_tools wiki!
 
-Welcome to the saildrone_mission_tools wiki!
 
 Here I've collected some tools that can be useful in real-time for mission management, and for quick data analysis. 
 
