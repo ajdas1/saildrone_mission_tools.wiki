@@ -3,7 +3,7 @@ Welcome to the saildrone_mission_tools wiki!
 Here I've collected some tools that can be useful in real-time for mission management, and for quick data analysis. 
 
 Some of the things included in this repository: 
-- retrieving latest position of gliders Franklin and 1091. [Link](https://github.com/ajdas1/saildrone_mission_tools/wiki/Retrieving-glider-positions)
+- retrieving latest position of gliders Franklin and 1091. [[Link|Retrieving-glider-positions]]
 - downloading the latest (generic) saildrone data.
 - predicting JASON-3 satellite overpass times at a location.
 - comparing saildrone and buoy observations.
