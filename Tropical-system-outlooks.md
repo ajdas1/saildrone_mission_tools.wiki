@@ -39,7 +39,15 @@ This step also only needs to be run once, since it is looking at the historical 
 This step is fast and only looks at the latest systems. Depending on how switches are set, it will download invest data (pre-storm, if _2.1_ is `True`), storm forecast data (once a storm is designated, if _2.2_ is `True`), and the storm best track data (if _2.3_ is `True`). The data will be stored in directories _2.4_, _2.5_, and _2.6_, respectively.
 
 
+**3. Saildrone data download defaults**:
+- _3.1_: `download_saildrone_data: True`
+- _3.2_: `download_saildrone_data_path: data/saildrone`
+- _3.3_: `all_saildrones: 1031, 1036, 1040, 1041, 1042, 1045, 1057, 1064, 1065, 1068, 1069, 1083`
+- _3.4_: `update_saildrones: 1031, 1036, 1040, 1041, 1042, 1045, 1057, 1064, 1065, 1068, 1069, 1083`
 
+This step will run whenever _3.1_ is set to `True`, but not if it is set to `False`. It will download all the saildrones listed in _3.4_ to the directory specified in _3.2_. You should always have at least two saildrones listed in _3.4_ - the process is very fast. 
+
+A note of caution -- the data is downloaded from the public NOAA PMEL ERDDAP, so it is updated only every 30 minutes or so, and it provides the data at the frequency it is displayed on the Saildrone Portal. If in real-time, the data contains gaps, those gaps will not be filled in with later downloads.
 
 
 
