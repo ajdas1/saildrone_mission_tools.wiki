@@ -38,3 +38,7 @@ A note of caution -- the data is downloaded from the public NOAA PMEL ERDDAP, so
 - _3.6_: `comparison_figure_path: buoy_comparison`
 
 This step will run when _3.1_ is `True`, and it will create a comparison figure between buoy _3.2_ and saildrone _3.3_ in the time range specified by _3.4_ and _3.5_ in `year-month-day hour:minute:second` format. The figure will be saved under in _3.6_ within the figures folder.
+
+Example output:
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/Comparison_SD1057_B41002_2023-08-07_2023-08-20.png)
+
