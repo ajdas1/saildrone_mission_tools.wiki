@@ -37,6 +37,11 @@ This step will run whenever _2.1_ (for download) and _2.2_ (for plotting) are se
 The figures will be stored in _2.5_.
 
 Example output:
+- saildrone locations are marked with stars
+- dropsonde locations are marked with circles
+- wind barbs show winds every 10 minutes
+- colors represent time
+
 ![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/IDALIA_NOAA9_2023-08-27.png)
 
 
