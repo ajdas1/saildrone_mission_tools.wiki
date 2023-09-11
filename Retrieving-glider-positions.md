@@ -1,11 +1,11 @@
 ```
-python ./scripts/get_latest_glider_position.py
+./bash/get_latest_glider_position.sh
 ```
 
 OR 
 
 ```
-./bash/get_latest_glider_position.sh
+python ./scripts/get_latest_glider_position.py
 ```
 
 Example output:
