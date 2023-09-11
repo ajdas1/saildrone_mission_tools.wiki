@@ -16,17 +16,32 @@ python ../scripts/create_nhc_outlook_areas_pdf_summary.py
 
 In order for things to run as expected, you will also need to set some switches in `./configs/config.yml` 
 
-**1. Saildrone data download defaults**:
-- _1.1_: `download_saildrone_data: True`
-- _1.2_: `download_saildrone_data_path: data/saildrone`
-- _1.3_: `all_saildrones: 1031, 1036, 1040, 1041, 1042, 1045, 1057, 1064, 1065, 1068, 1069, 1083`
-- _1.4_: `update_saildrones: 1031, 1036, 1040, 1041, 1042, 1045, 1057, 1064, 1065, 1068, 1069, 1083`
+**1. Downloading historic NHC data from ATCF and preprocessing wind radii**:
+- _1.1_: `download_nhc_atcf_data: False`
+- _1.2_: `download_nhc_atcf_data_path: data/hurricane_forecasts`
+- _1.3_: `atcf_start_year: 2002`
+- _1.4_: `atcf_end_year: 2023`
+- _1.5_: `preprocess_atcf_wind_radii: False`
 
-This step will run whenever _1.1_ is set to `True`, but not if it is set to `False`. It will download all the saildrones listed in _1.4_ to the directory specified in _1.2_. You should always have at least two saildrones listed in _1.4_ - the process is very fast. 
+This step will run whenever _1.1_ is set to `True`, but not if it is set to `False`. It will download the historical best track data from years _1.3_ to _1.4_ and store it in _1.2_. The reason the default years were chosen is because the wind radii data has been quality controlled in this time range. Before 2002, the wind radii data is very difficult to work with and inconsistent. The wind radii preprocessing will run if _1.5_ is set to `True`. 
 
-A note of caution -- the data is downloaded from the public NOAA PMEL ERDDAP, so it is updated only every 30 minutes or so, and it provides the data at the frequency it is displayed on the Saildrone Portal. If in real-time, the data contains gaps, those gaps will not be filled in with later downloads.
+This step also only needs to be run once, since it is looking at the historical record.
 
-If a file is not present, it will leave a message at the prompt.
+
+**2. Downloading NHC best track and forecast for current storm systems in the Atlantic**:
+- _2.1_: `download_nhc_invest_data: True`
+- _2.2_: `download_nhc_storm_data: True`
+- _2.3_: `download_nhc_btk_data: True`
+- _2.4_: `download_nhc_invest_data_path: data/hurricane_forecasts/invest`
+- _2.5_: `download_nhc_storm_data_path: data/hurricane_forecasts/storm`
+- _2.6_: `download_nhc_btk_data_path: data/hurricane_forecasts/best_track`
+
+This step is fast and only looks at the latest systems. Depending on how switches are set, it will download invest data (pre-storm, if _2.1_ is `True`), storm forecast data (once a storm is designated, if _2.2_ is `True`), and the storm best track data (if _2.3_ is `True`). The data will be stored in directories _2.4_, _2.5_, and _2.6_, respectively.
+
+
+
+
+
 
 Example output:
 
