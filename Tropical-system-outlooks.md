@@ -72,7 +72,5 @@ The final result will include three sections:
 - for each outlook area, a map showing the density of 34-kt winds for all storms that initiated in that outlook area; there is a cumulative map, as well as a clickable animation (at the end), which you can access when opening the PDF in Adobe Acrobat Reader. The animation will progress one day at a time, so you can see how many days in advance storms produced 34-kt winds at a given location.
 
 
-Example output:
-
-![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/20230911_1441.pdf)
+[Example output:](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/20230911_1441.pdf)
 
