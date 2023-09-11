@@ -26,7 +26,7 @@ conda env create -f configs/environment.yml
 conda activate sd_mission_tools
 
 cd util
-pwd (Linux/Mac) (to return the path to the directory, e.g., /Users/..../util)
+pwd (to return the path to the directory, e.g., /Users/..../util)
 conda develop /Users/..../util (insert path from previous line)
 ```
 
