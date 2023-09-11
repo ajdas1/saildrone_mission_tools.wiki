@@ -31,5 +31,4 @@ This step is relatively fast, and only extracts latitude and longitude position,
 This step will run if _3.1_ is set to `True`. It will predict the next _3.4_ overpasses (after the current time) at the location (lon, lat): (_3.2_, _3.3_).
 
 Example output:
-
-![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/fig_jason_overpass_output.png)
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/jason_overpass_output.png)
