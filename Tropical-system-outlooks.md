@@ -74,5 +74,10 @@ The final result will include three sections:
 - current outlooks, storm best tracks and forecasts, plus latest saildrone positions (on map and in text coordinates)
 ![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/outlook_areas_with_btks_and_fcsts.png)
 - for each active system (invest or storm), a slide including a map with best track and forecasted tracks for a set of models, and an intensity time series)
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/storm01_track.png)
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/storm01_intensity.png)
 - for each outlook area, a map showing the density of 34-kt winds for all storms that initiated in that outlook area; there is a cumulative map, as well as a clickable animation (at the end), which you can access when opening the PDF in Adobe Acrobat Reader. The animation will progress one day at a time, so you can see how many days in advance storms produced 34-kt winds at a given location.
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/outlook_areas_btks_area2.png)
+![](https://github.com/ajdas1/saildrone_mission_tools/blob/main/examples/outlook_areas_btks_area2_day03.png)
+
 
