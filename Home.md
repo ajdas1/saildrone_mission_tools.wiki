@@ -9,6 +9,7 @@ Some of the things included in this repository:
 - predicting JASON-3 satellite overpass times at a location. [[Link|Predicting JASON‐3 overpass times]]
 - comparing saildrone and buoy observations. [[Link|Buoy comparison]]
 - plotting real-time aircraft reconnaissance track with dropsondes and saildrone positions. [[Link|Real time aircraft reconnaissance]]
+- creating a list of dropsondes dropped by aircraft recon in the vicinity of saildrones. [[Link|Aircraft dropsondes in range]]
 - creating PDFs with NHC 7-day outlooks, forecasted tracks, and historical TS-wind radii. [[Link|Tropical system outlooks]]
 
 The data folders are laid out as follows:
