@@ -10,6 +10,8 @@ python ../scripts/process_aircraft_recon_data.py
 python ../scripts/plot_aircraft_recon_missions.py
 ```
 
+This set can be run **during** a recon flight - at that point, the limiting information would be the lagging saildrone data. Or **after** a recon flight, to get the whole picture.
+
 In order for things to run as expected, you will also need to set some switches in `./configs/config.yml` 
 
 **1. Saildrone data download defaults**:
